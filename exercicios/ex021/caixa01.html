@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modelos de caixas</title>
+    <style>
+      /*
+       user agent = configuração padrao do navegador
+       ordem para configurar o padding: top -> right -> bottom -> left
+       borda automatica = border: auto;
+       <header> = cabeçalho
+       <nav> = link
+       <main> = conteúdo
+       <article> = artigo 
+       <section> = agrupar bloco
+       <aside> = informações
+       <footer> = rodapé do site
+       sombra -> exemplo: box-shadow: 5px 3px 7px 1px rgba(0, 0, 0, 0.315);
+        (primeira configuração = deslocamento horizontal, segunda = deslocamento vertical, terceira = suavidade, quarta = faz a somra expandir em todas as direções e quinta = a cor da sombra(sepre preta))
+       colocar borda arredondadas = border-radius: 10px 0px; (primeira configuração = o lado de cima da esquerda e do lado da direita em baixo ja a segunda configuração significa = o lado esquerdo em baixo e o lado da direita em cima)
+       para criar uma bola =  
+            height: 100px;
+            width: 100px;
+            margin: 10px;
+            background-color: white;
+            border-radius: 50%;
+       criar variaiveis: root{
+             --}
+       * = regra global(para todos p, h1 e etc)
+       para colocar um video do youtube se adaptar sozinho primeiro envelopar com uma <div class:"video">, depois colocar o position: relative;, logo depois criar uma nova tag div.video >iframe{
+            position: absolute;
+            top: 5% ;
+            left: 5% ;
+            width; 90%;
+            height; 90%;  
+        }
+             (ir testando qual fica mais legal pro projeto) 
+       como mudar o ponto na lista = list-style-type: 'código' (para espaço usar \00A0, exememplo: \2714\00A0\00A0)
+        criar degrade = usar a tag background-image: linear-gradient(to ..., usar a cor que voce quer, transparent)
+
+       */
+      h1 {
+        /* box-level */
+        background-color: lightgreen;
+        height: 300px;
+        width: 300px;
+
+        border: 10px solid darkgreen;
+
+        padding: 10px;
+
+        margin: 20px 20px 40px 20px;
+
+        outline: 5px dashed salmon;
+      }
+      a {
+        /* inline-level */
+        border: 10px solid red;
+
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Exemplo de caixa box-level</h1>
+    <p>
+      Parágrafos são exemplos de box-level, mas os
+      <a href="#">links são exemplos de caixas inline-level.</a>Vamos ver como
+      tudo funciona.
+    </p>
+  </body>
+</html>
